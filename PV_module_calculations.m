@@ -1,4 +1,8 @@
 clc; clear;
+%% Group 31
+% Jonas Chan Yong Ann (20714873)	
+% Lee Honyong (20687121)		
+% Huang Yi Cheng (20702696)	
 
 %% ================= INPUT DATA =================
 % ---- PV MODULE ----
